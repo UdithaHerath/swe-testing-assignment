@@ -28,3 +28,10 @@ def test_large_numbers():
 
 def test_clear_returns_zero():
     assert clear() == 0.0
+
+def test_add_negative_numbers():
+    assert add(-5, -3) == -8
+
+
+def test_multiply_by_zero():
+    assert multiply(7, 0) == 0
