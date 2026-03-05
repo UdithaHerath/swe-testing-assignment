@@ -49,6 +49,18 @@ The Quick-Calc application provides the following functionality:
 
 ---
 
+## Example Usage
+
+```python
+from quick_calc.calculator import add, subtract, multiply, divide
+
+print(add(5,3))
+print(subtract(10,4))
+print(multiply(6,7))
+print(divide(20,5))
+
+
+
 # Setup Instructions
 
 ## 1. Clone the repository
